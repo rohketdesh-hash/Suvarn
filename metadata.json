@@ -1,0 +1,6 @@
+{
+  "name": "Suvarn Sakhi",
+  "description": "The Busy Mom's Maharashtrian Kitchen Companion — Quick 15-min recipes, school tiffin planners, and traditional masala guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
